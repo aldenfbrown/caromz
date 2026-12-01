@@ -116,7 +116,6 @@ export default function Home() {
       <header className="l-header">
         <div className="brand"><div className="brand-mark">8</div><div><h1 className="brand-title">CAROMZ</h1>
           <span className="brand-subtitle">A billiards angle training and visualizer</span></div></div>
-        <div className="tag">IMPROVE YOUR &gt; AIM &gt; CONTACT &gt; POSITION</div>
       </header>
       <section className="intro">
         <div className="eyebrow">YOUR PRACTICE TABLE</div>
