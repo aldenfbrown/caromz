@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Angle Lab — 8-Ball Pool Practice",
+  title: "Caromz.com — Billiard Angle Visualizer",
   description: "Interactive 8-ball pool angle, ghost-ball aiming, and position-play practice coach.",
 };
 
