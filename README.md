@@ -4,8 +4,17 @@
 # Angle Lab 
 - A responsive web application that helps billiards enthusiasts fine-tune 8-ball, cut-angle skills, and ghost-ball aiming. 
 
+- ## Features
+- Adjustable cut-angle and shot-distance controls
+- Far-corner, side-pocket, and near-corner target selection
+- Canvas-rendered cue ball, object ball, ghost-ball marker, and shot guides
+- Hide/show guide lines and random practice setup
+- Short knowledge-check quiz
+
+
 ## Tech Stack
-- Utilizing React.js, Next.js, and Angentic grooming.
+- React.js, Next.js, and Angentic grooming.
+
 
 ## Requirements
 - Node.js 20.19+ (use the same Node major version locally and in CI)
@@ -34,13 +43,6 @@ This is a standalone starter project. To add the trainer to an existing Next.js 
 - `app/globals.css` (merge styles if your app already has a global stylesheet)
 
 Keep your existing `package.json`, lockfile, Next.js config, OpenNext config, Wrangler config, and Cloudflare bindings unless you intentionally want to replace them. In particular, do not overwrite a working dependency lockfile just to add this page.
-
-## Features
-- Adjustable cut-angle and shot-distance controls
-- Far-corner, side-pocket, and near-corner target selection
-- Canvas-rendered cue ball, object ball, ghost-ball marker, and shot guides
-- Hide/show guide lines and random practice setup
-- Short knowledge-check quiz
 
 ## Accuracy note
 The table is a teaching diagram, not a full physics simulation. The angle control changes an illustrative layout; it does not calculate collision physics, throw, spin, rail rebound, or exact cue-ball position.
