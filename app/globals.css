@@ -8,11 +8,11 @@
   --gold: #e9bd68;
   --line: #315148;
   --green: #80d5a0;
-  --red: #ef786b
+  --red: #ef786b;
 }
 
 * {
-  box-sizing: border-box
+  box-sizing: border-box;
 }
 
 html,
@@ -21,135 +21,136 @@ body {
   min-height: 100%;
   background: radial-gradient(ellipse at 50% -20%, #24413a 0, #0d1717 55%);
   color: var(--cream);
-  font-family: "DM Sans", system-ui, sans-serif
+  font-family: "DM Sans", system-ui, sans-serif;
 }
 
 button,
 input,
 select {
-  font: inherit
+  font: inherit;
 }
 
 .page {
-  max-width: 1180px;
+  max-width: 73.75rem;
   margin: auto;
-  padding: 22px 24px 48px
+  padding: 1.375rem 1.5rem 3rem;
 }
 
 .topbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px
+  gap: 1rem;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px
+  gap: 0.75rem;
 }
 
 .mark {
-  width: 42px;
-  height: 42px;
+  width: 2.625rem;
+  height: 2.625rem;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: var(--gold);
-  color: #18201b;
+  background: var(--black);
+  box-shadow: 0 0.3125rem 1.25rem var(--cream);
+  color: var(--cream);
   font-weight: 800;
-  font-size: 20px;
-  box-shadow: 0 5px 20px #0005
+  font-size: 1.25rem;
+  box-shadow: 0 0.3125rem 1.25rem #0005;
 }
 
 .brand h1 {
-  font-size: 22px;
+  font-size: 1.375rem;
   letter-spacing: .04em;
-  margin: 0
+  margin: 0;
 }
 
 .brand span,
 .topTag,
 .eyebrow,
 .panelHead span {
-  font-size: 11px;
+  font-size: 0.6875rem;
   letter-spacing: .14em;
-  color: var(--muted)
+  color: var(--muted);
 }
 
 .topTag {
   color: var(--gold);
-  border: 1px solid #846d43;
-  border-radius: 99px;
-  padding: 7px 12px
+  border: 0.0625rem solid #846d43;
+  border-radius: 6.1875rem;
+  padding: 0.4375rem 0.75rem;
 }
 
 .intro {
-  margin: 31px 0 22px
+  margin: 1.9375rem 0 1.375rem;
 }
 
 .eyebrow {
   color: var(--gold);
-  font-weight: 700
+  font-weight: 700;
 }
 
 .intro h2 {
-  font-size: clamp(30px, 4.5vw, 43px);
+  font-size: clamp(1.875rem, 4.5vw, 2.6875rem);
   line-height: 1.05;
-  margin: 9px 0
+  margin: 0.5625rem 0;
 }
 
 .intro p {
   color: var(--muted);
-  max-width: 690px;
+  max-width: 43.125rem;
   margin: 0;
-  line-height: 1.65
+  line-height: 1.65;
 }
 
 .layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.65fr) minmax(300px, .85fr);
-  gap: 18px;
-  align-items: start
+  grid-template-columns: minmax(0, 1.65fr) minmax(18.75rem, .85fr);
+  gap: 1.125rem;
+  align-items: start;
 }
 
 .panel {
   background: linear-gradient(145deg, #192b29, #12201f);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  box-shadow: 0 18px 50px #0003;
-  overflow: hidden
+  border: 0.0625rem solid var(--line);
+  border-radius: 1.125rem;
+  box-shadow: 0 1.125rem 3.125rem #0003;
+  overflow: hidden;
 }
 
 .panelHead {
-  padding: 17px 19px;
-  border-bottom: 1px solid var(--line);
+  padding: 1.0625rem 1.1875rem;
+  border-bottom: 0.0625rem solid var(--line);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 12px
+  gap: 0.75rem;
 }
 
 .panelHead h3 {
   margin: 0;
-  font-size: 15px
+  font-size: 0.9375rem;
 }
 
 .panelHead span {
-  font-size: 10px
+  font-size: 0.625rem;
 }
 
 .tableWrap {
-  padding: 16px;
-  background: #0e1918
+  padding: 1rem;
+  background: #0e1918;
 }
 
 .tableShell {
-  border: 12px solid #68472e;
-  border-radius: 18px;
+  border: 0.75rem solid #68472e;
+  border-radius: 1.125rem;
   padding: 0;
-  box-shadow: inset 0 0 0 2px #a77a4d, 0 8px 22px #0008;
-  background: #0b5037
+  box-shadow: inset 0 0 0 0.125rem #a77a4d, 0 0.5rem 1.375rem #0008;
+  background: #0b5037;
 }
 
 .tableShell canvas {
@@ -157,129 +158,129 @@ select {
   width: 100%;
   height: auto;
   aspect-ratio: 1.78;
-  border-radius: 5px
+  border-radius: 0.3125rem;
 }
 
 .legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
-  padding: 12px 4px 0;
+  gap: 0.875rem;
+  padding: 0.75rem 0.25rem 0;
   color: var(--muted);
-  font-size: 12px
+  font-size: 0.75rem;
 }
 
 .dot {
   display: inline-block;
-  width: 9px;
-  height: 9px;
+  width: 0.5625rem;
+  height: 0.5625rem;
   border-radius: 50%;
-  margin-right: 6px
+  margin-right: 0.375rem;
 }
 
 .cueDot {
-  background: #f7f0dc
+  background: #f7f0dc;
 }
 
 .objectDot {
-  background: #e8bd67
+  background: #e8bd67;
 }
 
 .ghostDot {
-  background: #ef786b
+  background: #ef786b;
 }
 
 .pathDot {
-  background: #85d6a3
+  background: #85d6a3;
 }
 
 .controls {
-  padding: 18px 19px
+  padding: 1.125rem 1.1875rem;
 }
 
 .rangeHead {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
-  margin: 0 0 5px
+  gap: 0.75rem;
+  margin: 0 0 0.3125rem;
 }
 
 .rangeHead label {
-  font-weight: 700
+  font-weight: 700;
 }
 
 .rangeHead strong {
   color: var(--gold);
-  font-variant-numeric: tabular-nums
+  font-variant-numeric: tabular-nums;
 }
 
 input[type=range] {
   width: 100%;
   accent-color: var(--gold);
-  margin: 8px 0 16px
+  margin: 0.5rem 0 1rem;
 }
 
 select {
   background: #0e1b1a;
   color: var(--cream);
-  border: 1px solid var(--line);
-  border-radius: 9px;
-  padding: 8px 11px;
-  max-width: 55%
+  border: 0.0625rem solid var(--line);
+  border-radius: 0.5625rem;
+  padding: 0.5rem 0.6875rem;
+  max-width: 55%;
 }
 
 .buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: 9px;
-  margin-top: 14px
+  gap: 0.5625rem;
+  margin-top: 0.875rem;
 }
 
 button {
-  border: 1px solid #536e61;
-  border-radius: 10px;
+  border: 0.0625rem solid #536e61;
+  border-radius: 0.625rem;
   background: #203631;
   color: var(--cream);
-  padding: 10px 13px;
+  padding: 0.625rem 0.8125rem;
   font-weight: 700;
-  font-size: 13px;
+  font-size: 0.8125rem;
   cursor: pointer;
-  transition: .15s
+  transition: .15s;
 }
 
 button:hover:not(:disabled) {
-  transform: translateY(-1px);
-  border-color: var(--gold)
+  transform: translateY(-0.0625rem);
+  border-color: var(--gold);
 }
 
 button:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 2px solid var(--gold);
-  outline-offset: 3px
+  outline: 0.125rem solid var(--gold);
+  outline-offset: 0.1875rem;
 }
 
 .buttons .primary {
   background: var(--gold);
   color: #18201b;
-  border-color: var(--gold)
+  border-color: var(--gold);
 }
 
 .rightCol {
   display: grid;
-  gap: 18px
+  gap: 1.125rem;
 }
 
 .lesson,
 .practice {
-  padding: 18px 19px
+  padding: 1.125rem 1.1875rem;
 }
 
 .lesson h3,
 .practice h3 {
-  font-size: 19px;
-  margin: 5px 0 8px
+  font-size: 1.1875rem;
+  margin: 0.3125rem 0 0.5rem;
 }
 
 .lesson p,
@@ -287,163 +288,163 @@ select:focus-visible {
   margin: 0;
   color: #c3cec5;
   line-height: 1.6;
-  font-size: 14px
+  font-size: 0.875rem;
 }
 
 .tip {
-  margin-top: 14px;
-  padding: 12px 13px;
-  border-radius: 10px;
+  margin-top: 0.875rem;
+  padding: 0.75rem 0.8125rem;
+  border-radius: 0.625rem;
   background: #233a32;
-  border-left: 3px solid var(--gold);
+  border-left: 0.1875rem solid var(--gold);
   color: #e9e3d5;
-  font-size: 13px;
-  line-height: 1.5
+  font-size: 0.8125rem;
+  line-height: 1.5;
 }
 
 .steps {
   display: grid;
-  gap: 12px;
-  margin-top: 15px
+  gap: 0.75rem;
+  margin-top: 0.9375rem;
 }
 
 .steps > div {
   display: grid;
-  grid-template-columns: 27px 1fr;
-  gap: 10px;
-  align-items: start
+  grid-template-columns: 1.6875rem 1fr;
+  gap: 0.625rem;
+  align-items: start;
 }
 
 .steps > div > b {
-  width: 25px;
-  height: 25px;
+  width: 1.5625rem;
+  height: 1.5625rem;
   border-radius: 50%;
   display: grid;
   place-items: center;
   background: #2d493e;
   color: var(--gold);
-  font-size: 12px
+  font-size: 0.75rem;
 }
 
 .steps strong,
 .steps small {
-  display: block
+  display: block;
 }
 
 .steps strong {
-  font-size: 13px
+  font-size: 0.8125rem;
 }
 
 .steps small {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.45;
-  margin-top: 2px
+  margin-top: 0.125rem;
 }
 
 .practice .eyebrow {
-  margin-bottom: 5px
+  margin-bottom: 0.3125rem;
 }
 
 .quizOptions {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-  margin-top: 13px
+  gap: 0.5rem;
+  margin-top: 0.8125rem;
 }
 
 .quizOptions button {
-  padding: 10px 5px
+  padding: 0.625rem 0.3125rem;
 }
 
 .quizOptions button:disabled {
   opacity: .75;
-  cursor: default
+  cursor: default;
 }
 
 .quizOptions button.selected {
   border-color: var(--gold);
-  color: var(--gold)
+  color: var(--gold);
 }
 
 .feedback {
-  min-height: 58px;
-  margin-top: 12px;
+  min-height: 3.625rem;
+  margin-top: 0.75rem;
   color: var(--muted);
-  font-size: 13px;
-  line-height: 1.5
+  font-size: 0.8125rem;
+  line-height: 1.5;
 }
 
 .feedback.good {
-  color: var(--green)
+  color: var(--green);
 }
 
 .feedback.bad {
-  color: var(--red)
+  color: var(--red);
 }
 
 .next {
   background: transparent;
-  border-color: var(--line)
+  border-color: var(--line);
 }
 
 footer {
-  margin: 19px 4px 0;
+  margin: 1.1875rem 0.25rem 0;
   color: #83968a;
-  font-size: 12px;
-  text-align: center
+  font-size: 0.75rem;
+  text-align: center;
 }
 
-@media(max-width:850px) {
+@media(max-width:53.125rem) {
   .layout {
-    grid-template-columns: 1fr
+    grid-template-columns: 1fr;
   }
 
   .rightCol {
-    grid-template-columns: 1fr 1fr
+    grid-template-columns: 1fr 1fr;
   }
 
   .lesson {
-    grid-column: 1/-1
+    grid-column: 1/-1;
   }
 }
 
-@media(max-width:580px) {
+@media(max-width:36.25rem) {
   .page {
-    padding: 18px 14px 35px
+    padding: 1.125rem 0.875rem 2.1875rem;
   }
 
   .topTag {
-    display: none
+    display: none;
   }
 
   .intro {
-    margin-top: 26px
+    margin-top: 1.625rem;
   }
 
   .rightCol {
-    grid-template-columns: 1fr
+    grid-template-columns: 1fr;
   }
 
   .lesson {
-    grid-column: auto
+    grid-column: auto;
   }
 
   .tableShell {
-    border-width: 8px
+    border-width: 0.5rem;
   }
 
   .panelHead {
-    padding: 14px
+    padding: 0.875rem;
   }
 
   .controls,
   .lesson,
   .practice {
-    padding: 15px
+    padding: 0.9375rem;
   }
 
   .panelHead span {
-    font-size: 9px
+    font-size: 0.5625rem;
   }
 }
