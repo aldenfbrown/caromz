@@ -1,0 +1,63 @@
+.l-page {
+  max-width: 73.75rem;
+  margin: auto;
+  padding: 1.375rem 1.5rem 3rem;
+}
+
+.l-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.l-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(18.75rem, .85fr);
+  gap: 1.125rem;
+  align-items: start;
+}
+
+.l-sidebar {
+  display: grid;
+  gap: 1.125rem;
+}
+
+.l-footer {
+  margin: 1.1875rem 0.25rem 0;
+  color: #83968a;
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+@media (max-width: 53.125rem) {
+  .l-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .l-sidebar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .l-sidebar .lesson {
+    grid-column: 1/-1;
+  }
+}
+
+@media (max-width: 36.25rem) {
+  .l-page {
+    padding: 1.125rem 0.875rem 2.1875rem;
+  }
+
+  .l-header .tag {
+    display: none;
+  }
+
+  .l-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .l-sidebar .lesson {
+    grid-column: auto;
+  }
+}
