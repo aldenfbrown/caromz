@@ -5,6 +5,7 @@
   --panel: #142323;
   --cream: #f3ead8;
   --muted: #a9b9ad;
+  --black: #000000;
   --gold: #e9bd68;
   --line: #315148;
   --green: #80d5a0;
@@ -55,8 +56,8 @@ select {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: var(--gold);
-  color: #18201b;
+  background: var(--black);
+  color: var(--gold);
   font-weight: 800;
   font-size: 20px;
   box-shadow: 0 5px 20px #0005
