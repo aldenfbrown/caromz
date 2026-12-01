@@ -1,9 +1,9 @@
 <img width="1200" height="768" alt="Screenshot 2026-12-01 at 5 39 22 AM" src="https://github.com/user-attachments/assets/546e2648-2480-4c91-a5bc-a4e0ee906c3a" />
 
 
-# Angle Lab — Next.js 16 + Cloudflare Workers (OpenNext)
+# Angle Lab -
 
-A responsive App Router training site for 8-ball cut angles and ghost-ball aiming.
+A responsive App Router training site for 8-ball cut angles and ghost-ball aiming. Utilizing a Next.js 16 tech stack.
 
 ## Requirements
 - Node.js 20.19+ (use the same Node major version locally and in CI)
