@@ -81,7 +81,7 @@ function PoolTable({ angle, distance, pocket, guides }: { angle: number; distanc
     ctx.fillStyle = "#f0c878"; ctx.fillText("OBJECT", ob.x, ob.y - 34);
   }, [angle, distance, pocket, guides]);
 
-  return <div className="tableShell"><canvas ref={canvasRef} width={1000} height={562} aria-label="Pool table showing cue ball, object ball, ghost ball, and pocket paths" /></div>;
+  return <div className="table"><canvas className="table-canvas" ref={canvasRef} width={1000} height={562} aria-label="Pool table showing cue ball, object ball, ghost ball, and pocket paths" /></div>;
 }
 
 export default function Home() {
@@ -112,54 +112,54 @@ export default function Home() {
   function nextQuiz() { setQuizIndex((quizIndex + 1) % quizzes.length); setAnswer(null); }
 
   return (
-    <main className="page">
-      <header className="topbar">
-        <div className="brand"><div className="mark">8</div><div><h1>ANGLE LAB</h1><span>8-BALL PRACTICE COACH</span></div></div>
-        <div className="topTag">AIM · CONTACT · POSITION</div>
+    <main className="l-page">
+      <header className="l-header">
+        <div className="brand"><div className="brand-mark">8</div><div><h1 className="brand-title">ANGLE LAB</h1><span className="brand-subtitle">8-BALL PRACTICE COACH</span></div></div>
+        <div className="tag">AIM · CONTACT · POSITION</div>
       </header>
       <section className="intro">
         <div className="eyebrow">YOUR PRACTICE TABLE</div>
-        <h2>See the angle.<br />Own the shot.</h2>
-        <p>Train your cut-angle vision with a movable shot, a ghost-ball aiming guide, and short drills that connect potting accuracy to cue-ball position.</p>
+        <h2 className="intro-title">See the angle.<br />Own the shot.</h2>
+        <p className="intro-text">Train your cut-angle vision with a movable shot, a ghost-ball aiming guide, and short drills that connect potting accuracy to cue-ball position.</p>
       </section>
-      <div className="layout">
-        <section className="panel simulator">
-          <div className="panelHead"><h3>Interactive shot simulator</h3><span>TOP-DOWN VIEW · ILLUSTRATIVE</span></div>
-          <div className="tableWrap">
+      <div className="l-grid">
+        <section className="panel">
+          <div className="panel-head"><h3 className="panel-title">Interactive shot simulator</h3><span className="panel-meta">TOP-DOWN VIEW · ILLUSTRATIVE</span></div>
+          <div className="panel-stage">
             <PoolTable angle={angle} distance={distance} pocket={pocket} guides={guides} />
-            <div className="legend"><span><i className="dot cueDot" />Cue ball</span><span><i className="dot objectDot" />Object ball</span><span><i className="dot ghostDot" />Ghost-ball position</span><span><i className="dot pathDot" />Object-ball path</span></div>
+            <div className="legend"><span><i className="legend-dot legend-dot-cue" />Cue ball</span><span><i className="legend-dot legend-dot-object" />Object ball</span><span><i className="legend-dot legend-dot-ghost" />Ghost-ball position</span><span><i className="legend-dot legend-dot-path" />Object-ball path</span></div>
           </div>
           <div className="controls">
-            <div className="rangeHead"><label htmlFor="angle">Cut angle</label><strong>{angle}°</strong></div>
-            <input id="angle" type="range" min="0" max="75" value={angle} onChange={e => setAngle(Number(e.target.value))} />
-            <div className="rangeHead"><label htmlFor="distance">Shot distance</label><strong>{["", "Short", "Medium", "Long"][distance]}</strong></div>
-            <input id="distance" type="range" min="1" max="3" value={distance} onChange={e => setDistance(Number(e.target.value))} />
-            <div className="rangeHead"><label htmlFor="pocket">Pocket target</label><select id="pocket" value={pocket} onChange={e => setPocket(e.target.value as Pocket)}><option value="corner">Far corner</option><option value="side">Side pocket</option><option value="near">Near corner</option></select></div>
-            <div className="buttons"><button className="primary" onClick={newShot}>New shot setup</button><button onClick={() => setGuides(!guides)}>{guides ? "Hide guide lines" : "Show guide lines"}</button><button onClick={() => { setAngle(30); setDistance(2); setPocket("corner"); setGuides(true); }}>Reset</button></div>
+            <div className="controls-field"><label className="controls-label" htmlFor="angle">Cut angle</label><strong className="controls-value">{angle}°</strong></div>
+            <input className="controls-range" id="angle" type="range" min="0" max="75" value={angle} onChange={e => setAngle(Number(e.target.value))} />
+            <div className="controls-field"><label className="controls-label" htmlFor="distance">Shot distance</label><strong className="controls-value">{["", "Short", "Medium", "Long"][distance]}</strong></div>
+            <input className="controls-range" id="distance" type="range" min="1" max="3" value={distance} onChange={e => setDistance(Number(e.target.value))} />
+            <div className="controls-field"><label className="controls-label" htmlFor="pocket">Pocket target</label><select className="controls-select" id="pocket" value={pocket} onChange={e => setPocket(e.target.value as Pocket)}><option value="corner">Far corner</option><option value="side">Side pocket</option><option value="near">Near corner</option></select></div>
+            <div className="controls-actions"><button className="btn btn-primary" onClick={newShot}>New shot setup</button><button className="btn" onClick={() => setGuides(!guides)}>{guides ? "Hide guide lines" : "Show guide lines"}</button><button className="btn" onClick={() => { setAngle(30); setDistance(2); setPocket("corner"); setGuides(true); }}>Reset</button></div>
           </div>
         </section>
-        <aside className="rightCol">
+        <aside className="l-sidebar">
           <section className="panel lesson">
-            <div className="eyebrow">THE CONCEPT</div><h3>Ghost-ball aiming</h3>
-            <p>Imagine the cue ball arriving at the exact spot where it would just touch the object ball while sending it toward the pocket. That imagined cue-ball position is the <b>ghost ball</b>.</p>
-            <div className="tip">{angleTip}</div>
+            <div className="eyebrow">THE CONCEPT</div><h3 className="lesson-title">Ghost-ball aiming</h3>
+            <p className="lesson-text">Imagine the cue ball arriving at the exact spot where it would just touch the object ball while sending it toward the pocket. That imagined cue-ball position is the <b>ghost ball</b>.</p>
+            <div className="lesson-tip">{angleTip}</div>
             <div className="steps">
-              <div><b>1</b><span><strong>Find the pocket line</strong><small>Draw a line from the object-ball center to the pocket center.</small></span></div>
-              <div><b>2</b><span><strong>Place the ghost ball</strong><small>Move one ball-radius behind the object ball, opposite the pocket.</small></span></div>
-              <div><b>3</b><span><strong>Deliver through center</strong><small>Send the cue ball through the ghost-ball center with a smooth stroke.</small></span></div>
+              <div className="steps-item"><b className="steps-num">1</b><span><strong className="steps-title">Find the pocket line</strong><small className="steps-text">Draw a line from the object-ball center to the pocket center.</small></span></div>
+              <div className="steps-item"><b className="steps-num">2</b><span><strong className="steps-title">Place the ghost ball</strong><small className="steps-text">Move one ball-radius behind the object ball, opposite the pocket.</small></span></div>
+              <div className="steps-item"><b className="steps-num">3</b><span><strong className="steps-title">Deliver through center</strong><small className="steps-text">Send the cue ball through the ghost-ball center with a smooth stroke.</small></span></div>
             </div>
           </section>
           <section className="panel practice">
-            <div className="eyebrow">QUICK KNOWLEDGE CHECK</div><h3>Test your aiming knowledge</h3><p>{quiz.question}</p>
-            <div className="quizOptions">{quiz.options.map(option => <button key={option.value} className={answer === option.value ? "selected" : ""} disabled={answer !== null} onClick={() => setAnswer(option.value)}>{option.label}</button>)}</div>
-            <div className={`feedback ${answer === null ? "" : answer === quiz.answer ? "good" : "bad"}`} aria-live="polite">
+            <div className="eyebrow">QUICK KNOWLEDGE CHECK</div><h3 className="practice-title">Test your aiming knowledge</h3><p className="practice-text">{quiz.question}</p>
+            <div className="practice-options">{quiz.options.map(option => <button key={option.value} className={`btn practice-option${answer === option.value ? " is-selected" : ""}`} disabled={answer !== null} onClick={() => setAnswer(option.value)}>{option.label}</button>)}</div>
+            <div className={`practice-feedback${answer === null ? "" : answer === quiz.answer ? " is-success" : " is-error"}`} aria-live="polite">
               {answer === null ? "Choose an answer to check your understanding." : answer === quiz.answer ? quiz.explanation : `Not quite. ${quiz.explanation}`}
             </div>
-            <button className="next" onClick={nextQuiz}>Next question ↗</button>
+            <button className="btn btn-next" onClick={nextQuiz}>Next question ↗</button>
           </section>
         </aside>
       </div>
-      <footer>Practice note: start with stop-shot speed and center-ball contact. Add draw, follow, and sidespin after you can predict the natural roll.</footer>
+      <footer className="l-footer">Practice note: start with stop-shot speed and center-ball contact. Add draw, follow, and sidespin after you can predict the natural roll.</footer>
     </main>
   );
 }

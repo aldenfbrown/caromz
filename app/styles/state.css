@@ -1,0 +1,22 @@
+.btn:hover:not(:disabled) {
+  transform: translateY(-0.0625rem);
+  border-color: var(--gold);
+}
+
+.practice-option:disabled {
+  opacity: .75;
+  cursor: default;
+}
+
+.practice-option.is-selected {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.practice-feedback.is-success {
+  color: var(--green);
+}
+
+.practice-feedback.is-error {
+  color: var(--red);
+}
