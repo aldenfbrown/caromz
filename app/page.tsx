@@ -114,12 +114,13 @@ export default function Home() {
   return (
     <main className="l-page">
       <header className="l-header">
-        <div className="brand"><div className="brand-mark">8</div><div><h1 className="brand-title">ANGLE LAB</h1><span className="brand-subtitle">8-BALL PRACTICE COACH</span></div></div>
-        <div className="tag">AIM · CONTACT · POSITION</div>
+        <div className="brand"><div className="brand-mark">8</div><div><h1 className="brand-title">CAROMZ</h1>
+          <span className="brand-subtitle">A billiards angle training and visualizer</span></div></div>
+        <div className="tag">IMPROVE YOUR &gt; AIM &gt; CONTACT &gt; POSITION</div>
       </header>
       <section className="intro">
         <div className="eyebrow">YOUR PRACTICE TABLE</div>
-        <h2 className="intro-title">See the angle.<br />Own the shot.</h2>
+        <h2 className="intro-title">See the angle. Own the shot!</h2>
         <p className="intro-text">Train your cut-angle vision with a movable shot, a ghost-ball aiming guide, and short drills that connect potting accuracy to cue-ball position.</p>
       </section>
       <div className="l-grid">
