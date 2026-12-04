@@ -13,7 +13,7 @@
 
 .l-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.65fr) minmax(18.75rem, .85fr);
+  grid-template-columns: minmax(0, 1.65fr) minmax(18.75rem, 0.85fr);
   gap: 1.125rem;
   align-items: start;
 }

@@ -32,7 +32,7 @@
 
 .tag {
   font-size: 0.6875rem;
-  letter-spacing: .14em;
+  letter-spacing: 0.14em;
   color: var(--gold);
   border: 0.0625rem solid #846d43;
   border-radius: 6.1875rem;
@@ -41,7 +41,7 @@
 
 .eyebrow {
   font-size: 0.6875rem;
-  letter-spacing: .14em;
+  letter-spacing: 0.14em;
   color: var(--gold);
   font-weight: 700;
 }
@@ -87,7 +87,7 @@
 
 .panel-meta {
   font-size: 0.625rem;
-  letter-spacing: .14em;
+  letter-spacing: 0.14em;
   color: var(--muted);
 }
 
@@ -100,7 +100,9 @@
   border: 0.75rem solid #68472e;
   border-radius: 1.125rem;
   padding: 0;
-  box-shadow: inset 0 0 0 0.125rem #a77a4d, 0 0.5rem 1.375rem #0008;
+  box-shadow:
+    inset 0 0 0 0.125rem #a77a4d,
+    0 0.5rem 1.375rem #0008;
   background: #0b5037;
 }
 
@@ -177,7 +179,7 @@
   color: var(--cream);
   border: 0.0625rem solid var(--line);
   border-radius: 0.5rem;
-  padding: .5rem .5rem .5rem 0.75rem;
+  padding: 0.5rem 0.5rem 0.5rem 0.75rem;
   max-width: 55%;
 }
 
@@ -197,7 +199,7 @@
   font-weight: 700;
   font-size: 0.8125rem;
   cursor: pointer;
-  transition: .15s;
+  transition: 0.15s;
 }
 
 .btn-primary {
